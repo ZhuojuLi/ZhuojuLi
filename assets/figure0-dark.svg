@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" role="img" aria-labelledby="f0t-hd">
+  <title id="f0t-hd">Figure 0：三阶段演进（预算内归因、轨迹级回测、权重级干预）与拟议归因分流回流</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; fill: #E8E4DA; }
+    .bg { fill: #171614; stroke: #2F2D29; stroke-width: 1; }
+    .card { fill: #1F1E1B; stroke: #E8E4DA; stroke-width: 1; }
+    .t { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Songti SC", "Noto Serif CJK SC", serif; font-size: 15px; font-weight: 600; }
+    .s { font-size: 12px; fill: #A8A296; }
+    .m { font-size: 12px; fill: #8C867C; }
+    .lg { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 11px; fill: #8C867C; }
+    .a { font-size: 12px; fill: #D9825F; }
+    .ln { fill: none; stroke: #E8E4DA; stroke-width: 1.25; }
+    .dl { fill: none; stroke: #D9825F; stroke-width: 1.25; stroke-dasharray: 4 4; }
+    .hi { fill: none; stroke: #E8E4DA; stroke-width: 1.25; }
+    .ha { fill: none; stroke: #D9825F; stroke-width: 1.25; stroke-dasharray: none; }
+    .nd { fill: #1F1E1B; stroke: #D9825F; stroke-width: 1.25; }
+  </style>
+  <defs>
+    <marker id="ai" viewBox="0 0 7 7" refX="6" refY="3.5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path class="hi" d="M1 1L6 3.5L1 6"/></marker>
+    <marker id="aa" viewBox="0 0 7 7" refX="6" refY="3.5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path class="ha" d="M1 1L6 3.5L1 6"/></marker>
+  </defs>
+  <rect class="bg" x="0.5" y="0.5" width="999" height="279" rx="4"/>
+  <rect class="card" x="36" y="48" width="236" height="86" rx="2"/>
+  <rect class="card" x="382" y="48" width="236" height="86" rx="2"/>
+  <rect class="card" x="728" y="48" width="236" height="86" rx="2"/>
+  <text class="t" x="54" y="84">I · 预算内归因</text>
+  <text class="s" x="54" y="110">控变量拆分模型与系统收益</text>
+  <text class="t" x="400" y="84">II · 轨迹级回测</text>
+  <text class="s" x="400" y="110">回放定位失败，反例进入门禁</text>
+  <text class="t" x="746" y="84">III · 权重级干预</text>
+  <text class="s" x="746" y="110">SFT 行为消融 × 确定性几何验收</text>
+  <path class="ln" d="M278 91H376" marker-end="url(#ai)"/>
+  <text class="m" x="327" y="77" text-anchor="middle">终分看不见过程</text>
+  <path class="ln" d="M624 91H722" marker-end="url(#ai)"/>
+  <text class="m" x="673" y="77" text-anchor="middle">门禁不更新权重</text>
+  <path class="dl" d="M964 106H986V218H604"/>
+  <path class="dl" d="M596 218C556 218 500 192 500 138" marker-end="url(#aa)"/>
+  <path class="dl" d="M604 218C644 218 788 192 788 138" marker-end="url(#aa)"/>
+  <circle class="nd" cx="600" cy="218" r="4"/>
+  <text class="a" x="484" y="186" text-anchor="end">修系统 · 回测</text>
+  <text class="a" x="802" y="186">改权重 · 待验</text>
+  <text class="a" x="600" y="244" text-anchor="middle">Verifier 反例 → 归因分流</text>
+  <text class="lg" x="964" y="268" text-anchor="end">实线：已实证阶段　虚线：拟议回流（在研）</text>
+</svg>
